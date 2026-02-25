@@ -1,0 +1,34 @@
+# =============================================
+# Librerías específicas de apuestas deportivas
+# =============================================
+pybettor>=0.1.4            # Conversión de cuotas y Kelly Criterion
+sports-betting             # Backtesting de estrategias de apuestas (DataLoaders + Bettors)
+betfairlightweight>=2.20.0 # Cliente para la API de Betfair
+
+# =====================
+# Ciencia de datos
+# =====================
+pandas>=2.0.0
+numpy>=1.26.0
+scipy>=1.12.0
+
+# =====================
+# Visualización
+# =====================
+matplotlib>=3.8.0
+seaborn>=0.13.0
+plotly>=5.18.0
+
+# =====================
+# Entorno Jupyter
+# =====================
+jupyterlab>=4.0.0
+notebook>=7.0.0
+ipywidgets>=8.1.0
+
+# =====================
+# Utilitarios
+# =====================
+requests>=2.31.0
+python-dotenv>=1.0.0
+tabulate>=0.9.0

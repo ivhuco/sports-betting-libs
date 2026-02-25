@@ -1,0 +1,47 @@
+# ── Entorno virtual Python ──
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.Python
+pip-log.txt
+
+# ── Jupyter ──
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+*.ipynb_meta
+
+# ── Datos generados ──
+data/*.png
+data/*.csv
+data/*.parquet
+data/*.json
+
+# ── Variables de entorno / Credenciales ──
+.env
+.env.*
+*.env
+!.env.example
+
+# ── Certificados Betfair ──
+*.crt
+*.key
+*.pem
+certs/
+
+# ── macOS ──
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── IDEs ──
+.idea/
+.vscode/
+*.swp
+*.swo
+.spyproject/
